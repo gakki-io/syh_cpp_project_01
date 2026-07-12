@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="01_FixedThreadPool/01_FixedThreadPool.vcxproj" />
+  <Project Path="02_CachedThreadPool/02_CachedThreadPool.vcxproj" />
+  <Project Path="03_WorkStealingThreadPool/03_WorkStealingThreadPool.vcxproj" />
+  <Project Path="My_cpp_project01/My_cpp_project01.vcxproj" />
+</Solution>

@@ -1,0 +1,10 @@
+# 忽略 Visual Studio 的临时文件和编译输出
+.vs/
+x64/
+Debug/
+Release/
+*.suo
+*.user
+*.db
+*.opendb
+*.VC.db
